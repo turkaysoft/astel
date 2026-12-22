@@ -1,1 +1,8 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Questions and troubleshooting
+    url: https://github.com/turkaysoft/astel/discussions/categories/q-a
+    about: Ask for help understanding or using Astel.
+  - name: Ideas and early feedback
+    url: https://github.com/turkaysoft/astel/discussions/categories/ideas
+    about: Discuss an idea before turning it into a concrete feature request.

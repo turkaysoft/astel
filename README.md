@@ -1,114 +1,56 @@
-# Astel - Password Management Software
+<p align="center">
+  <img src="Astel/astel_images/astel_logo/AstelLogo.png" width="76" alt="">
+</p>
 
-[![GitHub downloads](https://img.shields.io/github/downloads/turkaysoft/astel/total?style=flat&color=1a893c&label=Downloads)](https://github.com/turkaysoft/astel/releases)
-[![GitHub stars](https://img.shields.io/github/stars/turkaysoft/astel?style=flat&color=0062cc&label=Stars)](https://github.com/turkaysoft/astel/stargazers)
-[![GitHub release](https://img.shields.io/github/v/release/turkaysoft/astel?style=flat&color=5a32a3&label=Latest%20Release)](https://github.com/turkaysoft/astel/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows-b31d28?style=flat&label=Platform)](https://github.com/turkaysoft/astel)
+<h1 align="center">Astel</h1>
 
-**Astel** is a secure and modern **password management software** developed by **Eray Türkay**. Designed with a strong focus on privacy and security, Astel keeps your data entirely on your computer and protects it with a secure, encrypted vault. With modern password protection, automatic locking, secure backups, and flexible data management, Astel provides a private and reliable way to manage your digital credentials.
+<p align="center">
+  <strong>Portable password management for Windows.</strong><br>
+  Built by Eray Türkay.
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/turkaysoft/astel/releases/latest"><img src="https://img.shields.io/badge/Download-Astel-5a32a3?style=for-the-badge&amp;logo=github" alt="Download the latest release of Astel"></a>
+  <a href="https://buymeacoffee.com/turkaysoft"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-0a6628?style=for-the-badge&amp;logo=buy-me-a-coffee&amp;logoColor=white" alt="Buy Me a Coffee"></a>
+</p>
 
-### Donate
-You can support this project by making a donation to help ensure its sustainability and the development of new features.
+<p align="center">
+  <a href="https://github.com/turkaysoft/astel/releases"><img src="https://img.shields.io/github/downloads/turkaysoft/astel/total?style=flat&amp;color=1a893c&amp;label=Downloads" alt="GitHub downloads"></a>
+  <a href="https://github.com/turkaysoft/astel/stargazers"><img src="https://img.shields.io/github/stars/turkaysoft/astel?style=flat&amp;color=0062cc&amp;label=Stars" alt="GitHub stars"></a>
+  <a href="https://github.com/turkaysoft/astel/releases/latest"><img src="https://img.shields.io/github/v/release/turkaysoft/astel?style=flat&amp;color=5a32a3&amp;label=Latest%20Release" alt="GitHub release"></a>
+  <a href="https://github.com/turkaysoft/astel"><img src="https://img.shields.io/badge/platform-Windows-b31d28?style=flat&amp;label=Platform" alt="Platform"></a>
+</p>
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-0a6628?style=flat&logo=buy-me-a-coffee&logoColor=white)](https://buymeacoffee.com/turkaysoft)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5edfc0fb-a505-4f10-a1e8-385549e5b813" width="900" alt="Astel's Windows password manager interface">
+</p>
 
----
+## Explore Astel
 
-## Key Features
+| Area | What you can do |
+| --- | --- |
+| **Local vault** | Store and organize credentials in an encrypted vault on your PC. |
+| **Password generator** | Create passwords from 12 to 48 characters. |
+| **Locking and clipboard** | Lock the vault after five minutes of inactivity and clear app-copied sensitive data from the clipboard on exit. |
+| **Backups** | Keep automatic backups of your vault or open the backup folder when you need it. |
+| **Import and export** | Move entries using encrypted Astel files or CSV. Treat exported CSV files as sensitive because they are not encrypted. |
 
-* **Privacy First:** Your data stays on your machine; no information is transferred to external servers.
-* **Pure Performance:** Developed exclusively in **C# and .NET Framework** with no external libraries or dependencies.
-* **Portable:** No installation required. Just download it, extract all files from the ZIP, select the appropriate architecture, and run it.
-* **Secure Vault:** Uses the new **Vault Format v2** with PBKDF2-HMAC-SHA-512 and 210,000 iterations for stronger protection against brute-force attacks.
-* **Strong Passwords:** Supports master passwords from **12 to 128 characters** and includes a modern, cryptographically secure password generator with lengths from 12 to 48 characters.
-* **Automatic Lock:** Automatically locks the vault after 5 minutes of inactivity and clears sensitive data from memory.
-* **Secure Data Management:** Provides safe vault operations, automatic backups, memory protection, and single-instance execution to help prevent data loss and conflicts.
-* **Secure Clipboard:** Sensitive data copied by the application is automatically cleared from the clipboard when the application closes.
-* **Flexible Data Transfer:** Supports encrypted `*.astel` and standard `*.csv` import and export with additional security protections.
-* **Modern UI:** Clean, intuitive interface compatible with Windows 11 design language, featuring Light, Dark, and System themes.
-* **Multilingual:** It supports 16 different languages, primarily English. You can access the supported languages here: [Supported Languages](https://github.com/turkaysoft/astel/discussions/3)
-* **Built-in Update Mechanism:** It features a built-in smart update mechanism developed specifically by **Türkaysoft**.
+Available in **16 languages** with light, dark, and system themes. The Astel app uses no third-party libraries.
 
----
+## Get started
 
-## Interface Preview
+| Step | What to do |
+| --- | --- |
+| **Download** | Get the ZIP from the [latest release](https://github.com/turkaysoft/astel/releases/latest). |
+| **Extract** | Unzip all files into one folder. No installer is needed. |
+| **Run** | Open `Astel_x64.exe` on x64 PCs or `Astel_arm64.exe` on ARM64 PCs. |
+| **Requirements** | Windows 10 22H2 (x64) or Windows 11 (x64 or ARM64), [.NET Framework 4.8.1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481), and at least 50 MB of free RAM. |
 
-<img width="1010" height="633" alt="Astel UI" src="https://github.com/user-attachments/assets/5edfc0fb-a505-4f10-a1e8-385549e5b813" />
+## Help and contribute
 
-
-## Password Generator
-
-<img width="586" height="557" alt="Astel Password Generator" src="https://github.com/user-attachments/assets/ac1a57d6-19e5-4668-972f-93c866184372" />
-
----
-
-## Getting Started
-
-1.  Navigate to the **[Releases](https://github.com/turkaysoft/astel/releases/latest)** page.
-2.  Download the latest ZIP file.
-3.  **Extract all files from the ZIP** (Important: Application requires all folder contents to run correctly).
-4.  Launch the executable corresponding to your architecture:
-    * `Astel_x64.exe`: For standard 64-bit Intel/AMD systems.
-    * `Astel_arm64.exe`: For ARM-based devices like Surface Pro.
-
----
-
-## Translation Support
-
-* **Translation Support:** Community-driven localization via the official [Translation Guide](https://github.com/turkaysoft/astel/discussions/3).
-
----
-
-## System Requirements
-
-| Feature | Minimum Requirements | Recommended Requirements |
-| :--- | :--- | :--- |
-| **OS** | Windows 10 22H2 x64 | Windows 11 25H2 x64 |
-| **CPU** | x64 or ARM64 | x64 or ARM64 |
-| **RAM** | 50 MB Free RAM | 75 MB Free RAM |
-| **.NET** | .NET Framework 4.8.1 | .NET Framework 4.8.1 |
-
----
-
-## Shortcut Keys
-
-| Shortcut | Action |
-|--|--|
-| `F1` | Light Theme |
-| `F2` | Dark Theme |
-| `F3` | System Theme |
-| `F4` | Starting With: Windowed |
-| `F5` | Starting With: Full Screen |
-| `F6` | Safety Warnings: On |
-| `F7` | Safety Warnings: Off |
-| `F8` | Password Mask: On |
-| `F9` | Password Mask: Off |
-| `F10` | Change Password |
-| `F11` | Check Updates |
-| `F12` | About |
-| `CTRL + P` | Password Generator |
-| `CTRL + Alt + D` | Donate Page |
-| `CTRL + Shift 1` | Export Astel File |
-| `CTRL + Shift 2` | Export CSV File |
-| `CTRL + Shift 3` | Import Astel File |
-| `CTRL + Shift 4` | Import CSV File |
-| `CTRL + Shift 5` | Backup On |
-| `CTRL + Shift 6` | Backup Off |
-| `CTRL + Shift 7` | Open Backup Folder |
-| `ESC` | Clear Selection |
-
----
-
-## Security
-
-* **Zero Data Export Policy:** Your privacy is our priority; no data leaves your machine.
-* **No Dependencies:** Developed entirely from scratch using its own source code, there are no risks from security vulnerabilities in third-party libraries.
-* **Open Source:** All source code for the program is open and can be reviewed by anyone.
-
----
-
-## License
-
-This software is offered free of charge as part of the **Türkaysoft solutions package** and is protected under the [**MIT License**](https://github.com/turkaysoft/astel?tab=MIT-1-ov-file).
+| Need | Where to go |
+| --- | --- |
+| **Project** | [Official website](https://turkaysoft.com/astel) · [MIT license](LICENSE) |
+| **Help** | [Ask a question](https://github.com/turkaysoft/astel/discussions/categories/q-a) · [Report a bug](https://github.com/turkaysoft/astel/issues/new/choose) |
+| **Contribute** | [Contribution guide](CONTRIBUTING.md) · [Help translate](https://github.com/turkaysoft/astel/discussions/3) |
+| **Privacy and security** | [Privacy policy](https://turkaysoft.com/privacy-policy) · [Security reporting](SECURITY.md) |

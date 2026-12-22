@@ -1,0 +1,12 @@
+# Visual Studio local state
+.vs/
+*.user
+
+# Build output (source translations live in the x64 Release tree)
+/Astel/obj/
+/Astel/bin/*
+!/Astel/bin/x64/
+/Astel/bin/x64/*
+!/Astel/bin/x64/Release/
+/Astel/bin/x64/Release/*
+!/Astel/bin/x64/Release/a_langs/
