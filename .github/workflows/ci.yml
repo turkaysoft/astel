@@ -37,9 +37,6 @@ jobs:
           if (-not (Test-Path "$output/Astel.exe" -PathType Leaf)) {
             throw "Expected Astel.exe was not produced for $env:BUILD_PLATFORM."
           }
-          if ($env:BUILD_PLATFORM -eq 'ARM64') {
-            Copy-Item -LiteralPath "Astel/bin/x64/Release/a_langs" -Destination "$output/a_langs" -Recurse -Force
-          }
           if (-not (Test-Path "$output/a_langs/English.ini" -PathType Leaf)) {
             throw "The built EXE is missing its required a_langs/English.ini."
           }

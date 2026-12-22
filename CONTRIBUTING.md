@@ -31,7 +31,7 @@ msbuild Astel\Astel.sln /m /p:Configuration=Release /p:Platform=ARM64
 
 | Step | What to do |
 | --- | --- |
-| **Build** | Find the executables in `Astel/bin/x64/Release/` and `Astel/bin/ARM64/Release/`. For local ARM64 testing, copy the shared `a_langs/` folder next to `Astel.exe`. Translations are tracked in `Astel/bin/x64/Release/a_langs/`. |
+| **Build** | Find the executables in `Astel/bin/x64/Release/` and `Astel/bin/ARM64/Release/`. Both use the tracked translations in `Astel/bin/x64/Release/a_langs/`. |
 | **Test** | Run the executable for your architecture and check the screens or features you changed. |
 | **Submit** | Work on a branch and open a focused pull request against `main`. Say what you tested, on which platform, and what remains untested. |
 
