@@ -1,0 +1,55 @@
+name: Build Astel
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build (${{ matrix.platform }})
+    runs-on: windows-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [x64, ARM64]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Validate translation files
+        if: matrix.platform == 'x64'
+        shell: pwsh
+        run: ./.github/scripts/check-translations.ps1
+      - uses: microsoft/setup-msbuild@30375c66a4eea26614e0d39710365f22f8b0af57 # v3
+      - name: Build release executable
+        shell: pwsh
+        env:
+          BUILD_PLATFORM: ${{ matrix.platform }}
+        run: |
+          msbuild Astel/Astel.sln /m /p:Configuration=Release "/p:Platform=$env:BUILD_PLATFORM"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $output = "Astel/bin/$env:BUILD_PLATFORM/Release"
+          if (-not (Test-Path "$output/Astel.exe" -PathType Leaf)) {
+            throw "Expected Astel.exe was not produced for $env:BUILD_PLATFORM."
+          }
+          if ($env:BUILD_PLATFORM -eq 'ARM64') {
+            Copy-Item -LiteralPath "Astel/bin/x64/Release/a_langs" -Destination "$output/a_langs" -Recurse -Force
+          }
+          if (-not (Test-Path "$output/a_langs/English.ini" -PathType Leaf)) {
+            throw "The built EXE is missing its required a_langs/English.ini."
+          }
+          $source = Get-ChildItem -LiteralPath Astel/bin/x64/Release/a_langs -Filter *.ini -File
+          $built = Get-ChildItem -LiteralPath "$output/a_langs" -Filter *.ini -File
+          if (Compare-Object @($source.Name) @($built.Name) -CaseSensitive) {
+            throw "The built language folder does not match the tracked files."
+          }
+          foreach ($file in $source) {
+            $expected = (Get-FileHash -LiteralPath $file.FullName).Hash
+            $actual = (Get-FileHash -LiteralPath (Join-Path "$output/a_langs" $file.Name)).Hash
+            if ($expected -ne $actual) { throw "Language output differs: $($file.Name)" }
+          }
