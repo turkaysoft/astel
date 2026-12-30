@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5edfc0fb-a505-4f10-a1e8-385549e5b813" width="900" alt="Astel's Windows password manager interface">
+  <img width="1010" height="633" alt="Astel UI" src="https://github.com/user-attachments/assets/b21c418e-4b1b-4657-8978-1254b245ddff" />
 </p>
 
 ## Explore Astel
