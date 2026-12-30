@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x64</Platform>
+    <ProjectGuid>{E6B7DEF9-BA5C-4DCA-9163-CD1768523145}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Astel</RootNamespace>
+    <AssemblyName>Astel</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|ARM64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\ARM64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>ARM64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|ARM64'">
+    <OutputPath>bin\ARM64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>ARM64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>AstelLogo.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>Astel.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AstelMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AstelMain.Designer.cs">
+      <DependentUpon>AstelMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AstelAbout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AstelAbout.Designer.cs">
+      <DependentUpon>AstelAbout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="astel_modules\AstelChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="astel_modules\AstelChangePassword.Designer.cs">
+      <DependentUpon>AstelChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="astel_modules\AstelLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="astel_modules\AstelLogin.Designer.cs">
+      <DependentUpon>AstelLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="astel_modules\AstelPasswordGenerator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="astel_modules\AstelPasswordGenerator.Designer.cs">
+      <DependentUpon>AstelPasswordGenerator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="astel_modules\AstelPasswordPrompt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="astel_modules\AstelPasswordPrompt.Designer.cs">
+      <DependentUpon>AstelPasswordPrompt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="astel_modules\AstelCSVExportPrompt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="astel_modules\AstelCSVExportPrompt.Designer.cs">
+      <DependentUpon>AstelCSVExportPrompt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="astel_modules\AstelCSVExportEngine.cs" />
+    <Compile Include="astel_modules\AstelSignIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="astel_modules\AstelSignIn.Designer.cs">
+      <DependentUpon>AstelSignIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TSCustomControls.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TSModules.cs" />
+    <Compile Include="TSSecureModule.cs" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AstelLogo.ico" />
+    <None Include="astel_images\astel_ui\theme_light\tm_update_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_theme_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_startup_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_settings_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_safety_warnings_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_password_generator_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_language_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_donate_mc_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_donate_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_data_transfer_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_data_import_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_data_export_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_change_password_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_auto_backup_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\tm_about_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\ct_update_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\ct_login_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\ct_link_mc_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\ct_github_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\ct_generate_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\ct_delete_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\ct_copy_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\ct_confirm_light.png" />
+    <None Include="astel_images\astel_ui\theme_light\ct_add_light.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_update_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_theme_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_startup_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_settings_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_safety_warnings_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_password_generator_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_language_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_donate_mc_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_donate_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_data_transfer_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_data_import_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_data_export_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_change_password_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_auto_backup_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\tm_about_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\ct_update_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\ct_login_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\ct_link_mc_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\ct_github_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\ct_generate_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\ct_delete_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\ct_copy_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\ct_confirm_dark.png" />
+    <None Include="astel_images\astel_ui\theme_dark\ct_add_dark.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup Condition="'$(PlatformTarget)' == 'ARM64'">
+    <Content Include="bin\x64\Release\a_langs\*.ini">
+      <TargetPath>a_langs\%(Filename)%(Extension)</TargetPath>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="TSUpdaterBridge.cs" />
+    <None Include="TSUpdaterBridge.targets" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="TSUpdaterBridge.targets" />
+  <Import Project="TSVersionSync.targets" />
+</Project>
